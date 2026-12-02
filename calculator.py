@@ -1,5 +1,8 @@
 def add_numbers(a, b):
     return a + b
 
-result = add_numbers(15, 7)
-print(result)
+def main():
+    result = add_numbers(15, 7)
+    print("The sum is:", result)
+
+main()
